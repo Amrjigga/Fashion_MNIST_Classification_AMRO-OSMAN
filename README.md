@@ -78,7 +78,3 @@ fashion-mnist-classification/
 - NumPy, Pandas, Matplotlib, Seaborn
 
 All installed via `requirements.txt`
-
-## For More Details
-
-See [report/REPORT.md](report/REPORT.md) for comprehensive analysis, methodology, and conclusions.
